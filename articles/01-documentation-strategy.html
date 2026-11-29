@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Build a Documentation Strategy (With a One-Page Plan)</title>
+<meta name="description" content="Build a documentation strategy step by step: user needs, audits, content types, owners, and metrics, plus a one-page documentation plan template.">
+<style>
+  :root { --text:#1f2933; --muted:#52606d; --accent:#1d6fd6; --line:#e4e7eb; --soft:#f5f7fa; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#ffffff; color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; font-size:18px; line-height:1.7; }
+  main { max-width:740px; margin:0 auto; padding:48px 20px 72px; }
+  h1 { font-size:2.1rem; line-height:1.25; margin:0 0 24px; letter-spacing:-0.01em; }
+  h2 { font-size:1.45rem; line-height:1.3; margin:48px 0 12px; }
+  h3 { font-size:1.15rem; margin:32px 0 8px; }
+  p, ul, ol { margin:0 0 18px; }
+  ul, ol { padding-left:1.4em; }
+  li { margin-bottom:8px; }
+  a { color:var(--accent); text-decoration:underline; text-underline-offset:2px; }
+  strong { font-weight:650; }
+  figure { margin:32px 0; }
+  img { display:block; width:100%; height:auto; border-radius:12px; }
+  .table-wrap { overflow-x:auto; margin:8px 0 24px; }
+  table { width:100%; border-collapse:collapse; font-size:0.95rem; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--soft); font-weight:650; }
+  @media (max-width:600px) { body { font-size:17px; } main { padding:32px 16px 56px; } h1 { font-size:1.7rem; } h2 { font-size:1.3rem; } }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>How to Build a Documentation Strategy That Your Team Will Actually Use</h1>
+<p>Most teams don't decide to have messy documentation. It happens one quick fix at a time. Someone writes a setup guide for a launch. Support adds an FAQ after a bad week. A product manager drops release notes into a shared drive. A year later, nobody knows which page is current, and readers stop trusting any of it.</p>
+<p>A documentation strategy is how you stop that drift. This guide walks through building one step by step, in plain terms, for teams without a dedicated docs department. At the end you'll have a one-page documentation plan you can fill in this week.</p>
+<figure><img src="images/01-documentation-strategy-hero.png" alt="A small team gathered around a whiteboard, sticking notes into columns while one person sorts printed manuals into labeled piles" loading="lazy"></figure>
+<h2>What is a documentation strategy?</h2>
+<p>A <strong>documentation strategy</strong> is a short, shared agreement about who your docs are for and what they must help those readers do. It also covers which types of content you'll write, who owns each piece, and how you'll know it's working.</p>
+<p>It is not a style guide or a tool choice. Those come later. The strategy answers <em>why</em> and <em>what</em>; a <strong>documentation plan</strong> turns that into <em>who</em> and <em>when</em>.</p>
+<p>The idea isn't new. Back in 2015, Mikey Ariel wrote on Opensource.com that teams "must plan, create, deliver, and manage" documentation "just like any other deliverable." That's still the core of documentation best practices. What has changed is how many places your content now shows up: help centers, in-app widgets, search results, and AI assistants.</p>
+<h2>Step 1: Start with user needs, not pages</h2>
+<p>The most common mistake is starting with a list of pages you think you should have. Start with the people instead.</p>
+<p>The UK government's content design guidance uses a simple, three-part format for this, and it works just as well for product and internal docs:</p>
+<ul><li><strong>As a…</strong> (who is the user, described by their relationship to the task)</li><li><strong>I need to…</strong> (what they want to do)</li><li><strong>So that…</strong> (why they want to do it)</li></ul>
+<p>For example: <em>"As a new account admin, I need to invite my team, so that we can start sharing documents on day one."</em></p>
+<p>Each need should describe an action, like setting up, fixing, or approving. The same guidance warns against writing needs that only justify content you already have. If you can't name the reader and the task, the page probably doesn't need to exist.</p>
+<p>To find needs, use evidence you already have: support tickets, help center searches, sales questions, and onboarding feedback. Group similar needs together. Those groups become the backbone of your docs.</p>
+<h2>Step 2: Take stock of what you already have</h2>
+<p>Before you plan new content, find out what exists. The Nielsen Norman Group describes two linked activities:</p>
+<ul><li>A <strong>content inventory</strong> is "a list of every piece of digital content you currently have," with basics like title, URL, owner, topic, and last-updated date.</li><li>A <strong>content audit</strong> then evaluates the quality of each item and decides whether to keep, update, or remove it.</li></ul>
+<p>You need both. An inventory tells you how much you have, not whether it's any good. NN/g's advice for keeping this manageable:</p>
+<ul><li><strong>Start small.</strong> Begin with the content people use most, or the content behind your top tasks.</li><li><strong>Set a timebox.</strong> Work in a fixed window so the audit ends with decisions, not an endless spreadsheet.</li><li><strong>Use a spreadsheet.</strong> A shared sheet works fine for most teams.</li></ul>
+<p>The result is a clear baseline: which pages to fix first, which to merge, and where the real gaps are.</p>
+<h2>Step 3: Choose a documentation framework for content types</h2>
+<p>Readers come to your docs for different reasons. A new user wants to learn; an experienced user wants to finish a task fast. A documentation framework gives each type of content one clear job, so pages don't try to do everything at once.</p>
+<p>A well-known, vendor-neutral model is Diátaxis. It sorts content into four types, each serving a different need:</p>
+<div class="table-wrap"><table><thead><tr><th>Content type</th><th>What it's for</th><th>Example</th></tr></thead><tbody><tr><td><strong>Tutorial</strong></td><td>Learning by doing, guided start to finish</td><td>"Create your first manual"</td></tr><tr><td><strong>How-to guide</strong></td><td>Getting a specific real-world task done</td><td>"How to add a custom domain"</td></tr><tr><td><strong>Reference</strong></td><td>Accurate facts to look up while working</td><td>"Account roles and permissions"</td></tr><tr><td><strong>Explanation</strong></td><td>Background and the "why"</td><td>"How approval workflows keep docs accurate"</td></tr></tbody></table></div>
+<p>You don't need to reorganize everything at once. The Diátaxis guidance itself recommends improving one thing, then the next. Pick one confusing section, split it by type, and repeat.</p>
+<figure><img src="images/01-documentation-strategy-inline-1.png" alt="A writer at a desk sorting index cards into a row of colored trays while a colleague points at a shelf of neatly labeled binders" loading="lazy"></figure>
+<h2>Step 4: Set priorities and documentation goals</h2>
+<p>You can't write everything at once. Increment's primer on documentation content strategy puts it simply: identify your audience and the problems to solve, then write the high-priority content first.</p>
+<p>A simple way to rank work is to score each user need on two questions:</p>
+<ol><li><strong>How many people hit this?</strong> (Use ticket counts, search volume in your help center, or page views.)</li><li><strong>How bad is it when the answer is missing?</strong> (A failed setup is worse than a cosmetic question.)</li></ol>
+<p>High on both? Write it this quarter. For most products, that means a getting-started guide and the handful of tasks that generate the most support requests. If you're starting from zero, a solid <a href="https://sonat.com/@sonat/sonat-articles/01-quick-start-guide?lang=en">quick start guide</a> is usually the best first investment.</p>
+<p>Then write down two or three <strong>documentation goals</strong> you can check, such as "new admins can complete setup without contacting support" or "every policy page has a named owner and a review date." Skip goals like "better docs"; you can't tell when you've reached them.</p>
+<h2>Step 5: Assign ownership and plan the documentation lifecycle</h2>
+<p>Content without an owner goes stale. Every page in your inventory needs a named person or role responsible for keeping it accurate, and NN/g notes the inventory itself needs an owner too.</p>
+<p>Then plan the whole <strong>documentation lifecycle</strong>, not just the writing:</p>
+<ul><li><strong>Create:</strong> who drafts, and from what source of truth.</li><li><strong>Review:</strong> who approves before anything goes live, especially for policies and procedures.</li><li><strong>Publish:</strong> where it appears, and in which languages.</li><li><strong>Maintain:</strong> when it's reviewed again, such as after each release or on a fixed schedule.</li><li><strong>Retire:</strong> what happens when it's no longer true.</li></ul>
+<p>Retirement is the step most teams skip. GOV.UK's guidance offers a useful test for outdated content: will leaving it as it is get in the way of a non-specialist user? If yes, update it, mark it as no longer current, or remove it and point readers to the page that replaced it.</p>
+<p>This is where <strong>documentation maintenance</strong> becomes routine instead of a yearly cleanup. For a deeper look at roles, approvals, and review cycles, see our guide to <a href="https://sonat.com/@sonat/sonat-articles/01-documentation-governance?lang=en">documentation governance</a>. If you publish in more than one language, build translation into the lifecycle from the start; our <a href="https://sonat.com/@sonat/sonat-articles/01-localization-strategy?lang=en">localization strategy</a> guide covers how.</p>
+<h2>Step 6: Measure what matters with docs analytics</h2>
+<p>A strategy you can't measure turns into a document nobody opens. Tie your <strong>docs analytics</strong> back to the goals you set in Step 4. Useful signals include:</p>
+<ul><li><strong>Search terms with no good result.</strong> These are your clearest content gaps.</li><li><strong>Page feedback.</strong> A simple "Was this helpful?" on each page shows where readers get stuck.</li><li><strong>Support tickets on topics you've documented.</strong> If tickets keep coming, the page isn't doing its job. Our article on <a href="https://sonat.com/@sonat/sonat-articles/01-ticket-deflection?lang=en">ticket deflection</a> goes deeper here.</li><li><strong>Readability.</strong> Long, dense pages lose readers. A <a href="https://sonat.com/@sonat/sonat-articles/01-readability-score?lang=en">readability score</a> gives you a quick, repeatable check.</li></ul>
+<p>Increment's primer calls gathering feedback "a key part of writing good documentation and developing an ongoing content strategy." Make it a habit: review these signals monthly, and feed what you learn into the next round of priorities.</p>
+<h2>Step 7: Plan for new readers, including AI assistants</h2>
+<p>Not every reader is a person browsing your help center. Some people now ask AI assistants, which answer from whatever public content they can find. A proposal called <strong>llms.txt</strong> even suggests a standard file to help AI agents use a website, though it is still a proposal, not a formal standard.</p>
+<p>You don't need to chase every new format. The basics that help people also help machines:</p>
+<ul><li>One clear, current page per topic, instead of three conflicting ones.</li><li>Descriptive headings that match the questions people actually ask.</li><li>Retired content removed or clearly marked, so it isn't quoted as fact.</li><li>Plain, direct language. Our guide to <a href="https://sonat.com/@sonat/sonat-articles/01-plain-language-technical-writing?lang=en">plain language technical writing</a> shows how.</li></ul>
+<p>A tidy single source of truth is the best preparation for any new channel.</p>
+<h2>Your one-page documentation plan template</h2>
+<p>Copy this into a doc and fill it in with your team. Keep it to one page; longer plans don't get read.</p>
+<ol><li><strong>Audiences:</strong> Who are our two or three main reader groups?</li><li><strong>Top user needs:</strong> Our ten most important "As a… I need to… so that…" statements.</li><li><strong>Baseline:</strong> Results of our inventory and audit: keep, update, and remove counts.</li><li><strong>Content types:</strong> Which tutorials, how-to guides, reference pages, and explanations each audience needs.</li><li><strong>Priorities:</strong> What we'll write or fix this quarter, ranked.</li><li><strong>Goals:</strong> Two or three checkable documentation goals.</li><li><strong>Owners:</strong> Who owns each section, and who approves changes.</li><li><strong>Lifecycle rules:</strong> When content is reviewed, and how it's retired.</li><li><strong>Measurement:</strong> Which signals we check, and how often.</li><li><strong>Next review date:</strong> When we revisit this plan.</li></ol>
+<h2>Where Sonat fits</h2>
+<p>A strategy only works if the tools don't get in the way. Sonat is built for non-technical teams who own documentation. Authors write in Google Docs or a simple editor, then publish to a help center or manual on your own domain. Approval workflows, version history, end-user feedback on each topic, readability checks, and machine translation support the lifecycle steps above. You can start on the free plan and grow from there.</p>
+<h2>Conclusion</h2>
+<p>A documentation strategy isn't a big document. It's a few clear decisions: who you're writing for, what they need to do, what comes first, who keeps it true, and how you'll know it works. Start with user needs, take stock of what you have, and give every page a type, an owner, and an end date. Then fill in the one-page plan and put the next review on the calendar.</p>
+</article>
+</main>
+</body>
+</html>
