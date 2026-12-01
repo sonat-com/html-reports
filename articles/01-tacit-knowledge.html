@@ -3,87 +3,175 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tacit Knowledge: What It Is and How to Capture It</title>
-<meta name="description" content="Tacit knowledge is the know-how your experts can&#x27;t easily put into words. Learn what it is, see examples, and follow a practical process to capture it.">
+<title>Tacit Knowledge: Capture What Your Team Never Writes Down</title>
+<meta name="description" content="What is tacit knowledge? See tacit vs explicit knowledge, real workplace examples, and a 7-step method to capture expert know-how in your docs.">
 <style>
-  *{box-sizing:border-box}
-  body{margin:0;background:#ffffff;color:#1f2933;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:18px;line-height:1.7}
-  main{max-width:720px;margin:0 auto;padding:48px 20px 72px}
-  h1{font-size:2.1rem;line-height:1.25;margin:0 0 24px;color:#102a43;letter-spacing:-0.01em}
-  h2{font-size:1.5rem;line-height:1.3;margin:48px 0 12px;color:#102a43}
-  h3{font-size:1.15rem;line-height:1.4;margin:32px 0 8px;color:#243b53}
-  p{margin:0 0 18px}
-  ul{margin:0 0 20px;padding-left:22px}
-  li{margin:0 0 8px}
-  a{color:#1d63c9;text-decoration:underline;text-underline-offset:2px}
-  a:hover{color:#0f4a9e}
-  strong{color:#102a43}
-  figure{margin:28px 0}
-  img{display:block;width:100%;height:auto;border-radius:12px}
-  @media (max-width:600px){body{font-size:17px} main{padding:32px 16px 56px} h1{font-size:1.7rem} h2{font-size:1.3rem}}
+  :root { --text: #1f2933; --muted: #52606d; --accent: #1d6fd8; --line: #e4e7eb; --soft: #f5f7fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #ffffff; color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 18px; line-height: 1.7; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 72px; }
+  h1 { font-size: 2.1rem; line-height: 1.25; margin: 0 0 28px; letter-spacing: -0.01em; }
+  h2 { font-size: 1.5rem; line-height: 1.3; margin: 48px 0 14px; }
+  h3 { font-size: 1.2rem; line-height: 1.35; margin: 32px 0 10px; }
+  p { margin: 0 0 18px; }
+  ul, ol { margin: 0 0 20px; padding-left: 1.4em; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  img { display: block; width: 100%; height: auto; border-radius: 12px; margin: 28px 0; }
+  .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  thead th { background: var(--soft); font-weight: 600; }
+  .cta { background: var(--soft); border-radius: 12px; padding: 20px 24px; margin-top: 32px; }
+  @media (max-width: 600px) { body { font-size: 17px; } h1 { font-size: 1.7rem; } h2 { font-size: 1.3rem; } main { padding: 32px 16px 56px; } }
 </style>
 </head>
 <body>
 <main>
 <article>
-<h1>Tacit Knowledge: How to Capture What Your Experts Can't Easily Explain</h1>
-<p>Every team has someone who "just knows." They know which customer complaint really points to a billing bug. They know the setting that fixes the export, and why the old process exists. Ask them to write it down and you often get a shrug: "It depends."</p>
-<p>That is tacit knowledge. It is one of the most valuable things your organization owns, and one of the easiest to lose. This guide explains what tacit knowledge is, how it differs from explicit knowledge, and gives you a step-by-step process for turning it into documentation your whole team can use.</p>
-<figure><img src="images/01-tacit-knowledge-hero.png" alt="A senior employee explains a process at a whiteboard while a younger colleague takes notes on a laptop" loading="lazy"></figure>
+<h1>Tacit Knowledge: How to Capture What Your Team Knows but Never Writes Down</h1>
+
+<p>Every team has one person everyone asks. They know which customer setting causes the strange error. They know the quick check that saves an hour. None of it is written down. When that person is on vacation, work slows. When they leave, some of it is gone for good.</p>
+
+<p>That know-how is <strong>tacit knowledge</strong>. This guide explains what it is, how it differs from explicit knowledge, and gives you a practical, seven-step way to turn more of it into documentation your team can use.</p>
+
+<img src="images/01-tacit-knowledge-hero.png" alt="A senior support agent explains a tricky fix to a new colleague while a third teammate writes notes into a shared document">
+
 <h2>What is tacit knowledge?</h2>
-<p><strong>Tacit knowledge is the know-how, judgment, and experience people carry in their heads that is hard to put into words.</strong> It is learned by doing, not by reading. Because it is difficult to articulate, it is also difficult to pass on through writing or speech alone.</p>
-<p>The philosopher Michael Polanyi, who introduced the idea, summed it up in his 1966 book <em>The Tacit Dimension</em>: "we can know more than we can tell." You can recognize a friend's face in a crowd without listing their features. An experienced support agent can sense an upset customer from one sentence without being able to explain the rule they used.</p>
-<h2>Tacit and explicit knowledge: what's the difference?</h2>
-<p><strong>Explicit knowledge</strong> is knowledge that has already been written down, drawn, or stated: a policy, a user manual, a product spec, a how-to article. Anyone can pick it up and use it without talking to the person who created it.</p>
-<p>Tacit knowledge works differently:</p>
-<ul><li><strong>How you get it.</strong> Explicit knowledge can be learned from a document. Tacit knowledge comes from practical experience in a specific context.</li><li><strong>How you share it.</strong> Explicit knowledge can be stored centrally and passed on without the original author. Tacit knowledge usually needs close interaction, shared context, and trust.</li><li><strong>Where it lives.</strong> Explicit knowledge sits in a system. Tacit knowledge is spread across people.</li></ul>
-<p>In practice the two are not cleanly separate. Most useful documentation starts as tacit knowledge that someone took the time to <em>externalize</em>. That is the term used in Nonaka and Takeuchi's well-known SECI model of knowledge creation for converting tacit knowledge into explicit form.</p>
+
+<p><strong>Tacit knowledge is the skill, judgment, and experience people carry in their heads but find hard to put into words.</strong> It is learned by doing, it depends on context, and the people who hold it often don't notice they have it.</p>
+
+<p>The idea comes from the scientist and philosopher Michael Polanyi. In <em>The Tacit Dimension</em> (1966), he summed it up in one line: "we can know more than we can tell." His classic example is a face. You can recognize a friend's face among thousands, yet you would struggle to explain exactly how you do it.</p>
+
+<p>At work, the same thing happens. An experienced engineer "just knows" a deployment looks wrong. A support lead can tell from two sentences whether a ticket is a bug or a training issue. They are right most of the time, but if you ask them to explain, they pause.</p>
+
+<h2>Tacit vs explicit knowledge</h2>
+
+<p>The easiest way to understand tacit knowledge is to compare it with its opposite.</p>
+
+<p><strong>Explicit knowledge</strong> is knowledge that has already been written down or recorded. You can store it, share it, and use it without the original expert in the room. A product manual, a price list, and a password-reset procedure are all explicit knowledge.</p>
+
+<p><strong>Tacit knowledge</strong> lives in people. It is personal and tied to context, and it usually moves between people through working side by side, shared experience, and trust.</p>
+
+<p>Here is the difference in practice:</p>
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th></th><th>Explicit knowledge</th><th>Tacit knowledge</th></tr>
+</thead>
+<tbody>
+<tr><td>Where it lives</td><td>Documents, systems, databases</td><td>People's heads and habits</td></tr>
+<tr><td>How it's shared</td><td>Reading, searching, linking</td><td>Watching, asking, doing together</td></tr>
+<tr><td>How it's learned</td><td>Quickly, by reading</td><td>Slowly, through experience</td></tr>
+<tr><td>What happens when someone leaves</td><td>It stays</td><td>It often leaves with them</td></tr>
+<tr><td>Example</td><td>"Click <strong>Settings → Reset</strong>"</td><td>Knowing <em>when</em> a reset will make things worse</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Explicit and tacit knowledge are not rivals. Most useful documentation is explicit knowledge that started out tacit. Someone noticed a pattern, explained it, and wrote it down.</p>
+
 <h2>Tacit knowledge examples at work</h2>
-<p>Tacit knowledge is easier to spot when you look for it in everyday tasks:</p>
-<ul><li><strong>Support:</strong> knowing which three questions to ask first, because they solve most tickets in that category.</li><li><strong>Operations:</strong> knowing that a supplier's "next week" usually means two weeks, and planning around it.</li><li><strong>Product:</strong> knowing why a feature behaves a certain way, including the customer request and trade-off behind it.</li><li><strong>IT:</strong> knowing the order to restart services so the system comes back cleanly, which is not in any runbook.</li><li><strong>Sales and onboarding:</strong> knowing which part of the setup confuses new customers, and how to explain it simply.</li></ul>
-<p>None of these are secrets. They just never made it onto the page.</p>
-<h2>Why capturing tacit knowledge matters now</h2>
-<h3>People move on faster</h3>
-<p>Expertise builds over time, and time in a role is limited. According to the US Bureau of Labor Statistics, median tenure with a current employer was 4.1 years in January 2026. Workers aged 55 to 64 had a median tenure of 9.6 years, more than three times that of workers aged 25 to 34 (3.0 years).</p>
-<p>That gap matters. Your longest-serving people often hold the deepest context, and they are the closest to retirement. A Deloitte analysis of knowledge management puts it plainly: institutional knowledge "lives in people, not systems."</p>
-<h3>Knowledge silos slow everyone down</h3>
-<p>When know-how stays in a few heads, those people become bottlenecks. Colleagues wait for answers, repeat mistakes that were solved years ago, and build their own workarounds. These knowledge silos are rarely anyone's fault. They form naturally whenever learning happens faster than writing.</p>
-<h3>AI only knows what you've written down</h3>
-<p>Many teams now put AI assistants on top of their documentation. That raises the stakes. An AI tool can only answer from the content it is given. If your expert's judgment was never captured, the assistant cannot use it.</p>
-<p>Writing in <em>California Management Review</em> in March 2026, Teresa Tung and Philippe Roussiere argue that this judgment is what sets companies apart: "In a world where data is abundant and models are open, tacit knowledge is your next competitive moat."</p>
-<h2>How to capture tacit knowledge: a 6-step process</h2>
-<p>You will never write down everything an expert knows, and you don't need to. The goal is to capture the knowledge that matters most, in a form others can act on.</p>
-<figure><img src="images/01-tacit-knowledge-inline-1.png" alt="A small team sorts sticky notes on a table while a colleague types up the results on a laptop" loading="lazy"></figure>
-<h3>1. Find the knowledge that matters most</h3>
-<p>Don't try to document everything at once. Start with the knowledge that would hurt most to lose:</p>
-<ul><li>Tasks only one or two people can do</li><li>Questions that land on the same person again and again</li><li>Processes with a planned handover, such as a retirement, role change, or parental leave</li></ul>
-<p>A short list of high-impact topics beats an ambitious plan nobody finishes.</p>
-<h3>2. Watch and ask instead of asking people to "write it up"</h3>
-<p>Experts are often the worst people to write their own knowledge down. It feels obvious to them, so they skip steps. Better options:</p>
-<ul><li><strong>Shadowing:</strong> sit with the expert while they do the task and note every decision they make.</li><li><strong>Structured interviews:</strong> ask "what do you check first?", "when would you do it differently?", and "what mistakes do new people make?"</li><li><strong>Walk-throughs:</strong> record the expert talking through a real task on screen.</li></ul>
-<p>Questions about exceptions are the most valuable. That is where judgment lives.</p>
-<h3>3. Capture the "why," not just the steps</h3>
-<p>A checklist tells someone what to do. Tacit knowledge tells them what to do when the checklist doesn't fit. Tung and Roussiere call this codifying "without flattening": keep the context about when and why experts break the usual rule.</p>
-<p>For each process, add a short section such as "When this doesn't work" or "Things to watch for." Include real examples. A single concrete case often teaches more than a page of rules.</p>
-<h3>4. Turn notes into clear, searchable documentation</h3>
-<p>Raw notes and recordings are a start, not an end. Shape them into documents people will actually use:</p>
-<ul><li>One topic per page, with a title that matches how people search</li><li>Short steps, plain language, and screenshots where they help</li><li>A clear owner and a date for the next review</li></ul>
-<p>Write for the newest person on the team. If they can follow it, everyone can.</p>
-<h3>5. Let the expert review it, then publish it</h3>
-<p>Information capture is not the same as knowledge capture. As one knowledge management practitioner told <em>Reworked</em>: "I think we're confusing information capture with knowledge capture." A transcript or an AI summary can miss the nuance that made the expert's approach work.</p>
-<p>Ask the original expert to review the draft before it goes live. Then publish it somewhere central and searchable, not in a personal folder.</p>
-<h3>6. Keep it alive with feedback</h3>
-<p>Documentation starts to drift the day it is published. Make it easy for readers to flag what's unclear or outdated, and route that feedback back to the owner. Each question a reader asks is a sign of tacit knowledge that hasn't been captured yet.</p>
-<h2>Make sharing feel safe and worth it</h2>
-<p>Process alone won't get experts to share. Knowledge management thinker Dave Snowden put it this way: "Knowledge can only be volunteered; it cannot be conscripted." People share more when they trust how their knowledge will be used.</p>
-<p>A few habits help:</p>
-<ul><li><strong>Give visible credit.</strong> Name the expert on the topics they shaped.</li><li><strong>Show the impact.</strong> Share how often their documentation is read, or which questions it answered.</li><li><strong>Pair people up.</strong> Junior/senior tandems work well for passing on tacit knowledge. A 2025 study in the journal <em>Societies</em> found the most important success factors were clear roles, complementary skills, matching personalities, and trust. Clarity of roles was the factor interviewees emphasized most.</li><li><strong>Be clear about AI.</strong> Explain how captured content will be used, so experts don't feel they are training their own replacement.</li></ul>
-<h2>Where Sonat fits</h2>
-<p>Capturing tacit knowledge only pays off if people can find and trust the result. Sonat gives your team one home for that documentation. Experts and writers can draft where they already work, including Google Docs, then publish to a searchable <a href="https://sonat.com/solutions/internal-knowledge-base/">internal knowledge base</a> where version history keeps every earlier version of each page.</p>
-<p>With the <a href="https://sonat.com/features/ai-answer-generator/">AI Answer Generator</a>, readers get short answers drawn from your own published documentation, with links back to the source pages. It also flags the questions your docs don't cover yet, which shows you exactly where the next piece of tacit knowledge is waiting to be captured.</p>
-<h2>Conclusion</h2>
-<p>Tacit knowledge is the experience your best people carry with them: the shortcuts, the exceptions, and the reasons behind the rules. You can't capture all of it, but you can capture the parts that matter most. Start with the riskiest topics, watch and ask instead of asking for write-ups, keep the "why," and give experts the final review. Then publish it where everyone can find it.</p>
-<p>Ready to turn your team's know-how into documentation people actually use? <a href="https://sonat.com/pricing/">Start free with Sonat</a> — no credit card required.</p>
+
+<p>Tacit knowledge shows up in every department. A few common examples:</p>
+
+<ul>
+<li><strong>Customer support:</strong> knowing which questions really mean "the onboarding email confused me," and which phrasing calms an upset customer.</li>
+<li><strong>IT and operations:</strong> knowing which alerts are noise, which server to check first, and the unofficial order of steps that actually works during an outage.</li>
+<li><strong>Product teams:</strong> knowing why a feature was built a certain way, and which earlier ideas customers rejected.</li>
+<li><strong>Sales and success:</strong> knowing which accounts need a phone call instead of an email, and what a "maybe" from a certain buyer really means.</li>
+<li><strong>Compliance and finance:</strong> knowing which edge cases auditors always ask about, and where the official policy needs extra explanation.</li>
+</ul>
+
+<p>Researchers Dorothy Leonard and Walter Swap call the most valuable form of this experience "deep smarts." In their <em>Harvard Business Review</em> article, they describe it as "the stuff that produces that mysterious quality, good judgment." They also note that this insight is based more on know-how than on facts. That is exactly why it rarely ends up in a document by accident.</p>
+
+<h2>Why tacit knowledge walks out the door</h2>
+
+<p>Explicit knowledge stays when people leave. Tacit knowledge usually doesn't.</p>
+
+<p>A 2024 study in the <em>SA Journal of Human Resource Management</em> looked at knowledge loss in South African state-owned enterprises. The researchers interviewed 20 HR managers, analyzed annual reports, and surveyed 145 respondents. They found that tacit knowledge loss was driven mainly by voluntary and involuntary employee turnover, combined with a lack of retention strategies. Their conclusion: organizations need to treat knowledge as a strategic issue, not an afterthought.</p>
+
+<p>You don't need a research study to see this in your own team. Look for these warning signs:</p>
+
+<ul>
+<li>One person answers the same questions in chat every week.</li>
+<li>New hires take months to get confident, even with good onboarding.</li>
+<li>Projects stall when a specific colleague is out.</li>
+<li>People say "ask Sam" instead of "check the docs."</li>
+</ul>
+
+<p>Each one is a sign that important knowledge lives only in people.</p>
+
+<h2>How to capture tacit knowledge: a 7-step method</h2>
+
+<p>You can't write down <em>everything</em> a person knows. Some skills only come with practice. But you can capture far more than most teams do. This is the method we recommend.</p>
+
+<img src="images/01-tacit-knowledge-capture.png" alt="Two colleagues sit at a desk while one explains a task shown on her laptop and the other writes each step in a notebook">
+
+<h3>1. Find the knowledge that would hurt most to lose</h3>
+
+<p>Start with risk, not with people. Ask: "If this person left tomorrow, what would break or slow down?" List the tasks, decisions, and customer situations that only one or two people handle well. These are your first targets.</p>
+
+<h3>2. Identify who holds it</h3>
+
+<p>For each item on the list, name the people who know it best. Often it's not the most senior person. It's the one who has done the task most often, or who handles the strange cases.</p>
+
+<h3>3. Watch the work, don't just ask about it</h3>
+
+<p>When people explain a task from memory, they can skip the small checks that have become automatic for them. That's the "know more than we can tell" problem in action. Sit with them while they do the task, or record a screen-share where they talk through it out loud. You'll see the shortcuts and judgment calls that never come up in a conversation.</p>
+
+<h3>4. Ask about decisions and exceptions</h3>
+
+<p>The most valuable knowledge hides in the "it depends." Good questions include:</p>
+
+<ul>
+<li>"How do you know when this is going wrong?"</li>
+<li>"What do you check first, and why?"</li>
+<li>"When would you <em>not</em> follow the usual steps?"</li>
+<li>"What mistake do new people usually make here?"</li>
+</ul>
+
+<p>Stories work well too. Ask for the last time something went badly and what they did. A story carries context that a checklist leaves out.</p>
+
+<h3>5. Write it together, in plain language</h3>
+
+<p>Turn your notes into a short draft right away, then review it with the expert. Keep each article focused on one task or one decision. Use numbered steps for procedures (our <a href="https://sonat.com/@sonat/sonat-articles/01-standard-operating-procedure-guide">standard operating procedure guide</a> shows how) and add a short "Why this matters" or "Watch out for" note where judgment is involved. If the expert says "that's not quite right," you're getting closer to the real knowledge.</p>
+
+<h3>6. Put it where people already look</h3>
+
+<p>Knowledge that's hard to find might as well not exist. Publish it in your team's knowledge base, link it from related articles, and make it searchable. If your team already writes in Google Docs, a tool like <a href="https://sonat.com">Sonat</a> lets you keep writing there and publish to a searchable, organized knowledge base without extra steps.</p>
+
+<h3>7. Review it and let readers tell you what's missing</h3>
+
+<p>Tacit knowledge keeps changing as people learn. Set a review date for each article and ask readers to flag gaps. Feedback like "this didn't cover my case" points you to the next piece of knowledge worth capturing. If you're starting a broader effort, our guide to <a href="https://sonat.com/@sonat/sonat-articles/01-knowledge-sharing">knowledge sharing at work</a> covers the habits that keep this going.</p>
+
+<h2>The SECI model, in plain words</h2>
+
+<p>If you read about knowledge management, you'll meet the SECI model. It was developed by Ikujiro Nonaka, later with Hirotaka Takeuchi. Nonaka argued in <em>Harvard Business Review</em> that "in an economy where the only certainty is uncertainty, the one sure source of lasting competitive advantage is knowledge."</p>
+
+<p>The model describes four ways knowledge moves:</p>
+
+<ol>
+<li><strong>Socialization (tacit → tacit):</strong> people learn by working alongside each other, like shadowing or mentoring.</li>
+<li><strong>Externalization (tacit → explicit):</strong> someone puts their know-how into words, diagrams, or examples. This is the step most documentation teams own.</li>
+<li><strong>Combination (explicit → explicit):</strong> written knowledge is organized, linked, and combined into a knowledge base or manual.</li>
+<li><strong>Internalization (explicit → tacit):</strong> people read the docs, apply them, and build their own experience.</li>
+</ol>
+
+<p>The 7-step method above mostly lives in step 2, externalization, with a little of step 3. Mentoring and shadowing (step 1) still matter for the skills that can't be fully written down.</p>
+
+<h2>Why capturing tacit knowledge matters more with AI</h2>
+
+<p>More teams now use AI assistants to answer questions from their documentation. These tools can only work with what has been written down. If the real answer lives in one person's head, the assistant can't find it, and it may give a confident answer that misses the exception that matters.</p>
+
+<p>That makes knowledge capture more valuable, not less. Every "it depends" you document becomes something both people and AI tools can use. It's the same work as before, but it now pays off twice.</p>
+
+<h2>Start small and keep going</h2>
+
+<p>Tacit knowledge is what makes your best people so effective, and it's the knowledge most at risk when they're busy, away, or gone. You won't capture all of it, and you don't need to. Pick the one task that would hurt most to lose, sit with the person who knows it best, and publish a clear article this week. Then do it again.</p>
+
+<p class="cta">Ready to give that knowledge a home? <a href="https://sonat.com">Create a free Sonat account</a> and publish your first knowledge base article straight from Google Docs.</p>
 </article>
 </main>
 </body>
