@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simplified Technical English: Rules, Examples, How to Use It</title>
+<meta name="description" content="Learn what Simplified Technical English (ASD-STE100) is, its core writing rules, before-and-after examples, and how to apply STE to your docs.">
+<style>
+:root{--text:#1f2933;--muted:#52606d;--accent:#1d6fd8;--line:#e4e7eb;--bg:#ffffff;--soft:#f5f7fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:2.1rem;line-height:1.2;margin:0 0 24px;letter-spacing:-.01em}
+h2{font-size:1.5rem;line-height:1.3;margin:48px 0 14px}
+h3{font-size:1.2rem;margin:32px 0 10px}
+p,li{color:var(--text)}
+ul,ol{padding-left:1.4em}
+li{margin:6px 0}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(29,111,216,.3)}
+a:hover{border-bottom-color:var(--accent)}
+figure{margin:32px 0}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+.table-wrap{overflow-x:auto;margin:24px 0;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-weight:600}
+tr:last-child td{border-bottom:none}
+strong{font-weight:650}
+@media (max-width:600px){body{font-size:16px}h1{font-size:1.7rem}h2{font-size:1.3rem}main{padding:32px 16px 64px}}
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>Simplified Technical English: Rules, Examples, and How to Use It</h1>
+<p>Your readers do not read your manual the way you wrote it. Many of them read in their second or third language. Some read it through a machine translation. More and more of them now read it through an AI assistant that summarizes your docs. Every one of these readers struggles with the same things: long sentences, vague verbs, and words that can mean three different things.</p>
+<p>Simplified Technical English (STE) was built to fix exactly that. This guide explains what STE is, walks through its core rules with before-and-after examples, and shows how a documentation team outside aerospace can use STE principles without a heavy rollout.</p>
+<figure><img src="images/01-simplified-technical-english-hero.png" alt="A technical writer at a desk shortens long sentences on a printed manual page while a colleague holding a tablet reads the simpler version"></figure>
+<h2>What is Simplified Technical English?</h2>
+<p><strong>Simplified Technical English (ASD-STE100) is an international standard for writing technical documentation in a controlled form of English.</strong> It has two parts: a set of writing rules for grammar and style, and a dictionary of approved words. In this dictionary, each word usually has one meaning and one part of speech.</p>
+<p>The goal is not "easy English" for its own sake. The goal is text that every reader understands the same way, the first time.</p>
+<h2>Where ASD-STE100 came from</h2>
+<p>STE started in aviation maintenance. In 1979, European airlines asked aircraft manufacturers for a controlled form of English. Manuals at the time came in American English, British English, and English written by non-native speakers. According to the standard's maintainers, about 80% of the airlines that made the request were not from English-speaking countries. Misread maintenance steps are a safety risk.</p>
+<p>The first version was released in 1986 as AECMA Simplified English. It later became a specification named ASD-STE100. With <strong>Issue 9, released in January 2025</strong>, it officially became an international standard. That change did not add rules. Instead, it clarified 31 of the 53 existing rules and updated 555 dictionary entries.</p>
+<p>Two facts make STE more accessible than many people expect:</p>
+<ul><li><strong>It is free.</strong> You can request an official PDF copy of the standard from the maintainers at no cost.</li><li><strong>It is maintained on a schedule.</strong> A new issue usually comes out every three years. Issue 10 is planned for January 2028.</li></ul>
+<h2>The core Simplified Technical English rules</h2>
+<p>The standard contains <strong>53 writing rules in 9 sections</strong>. Its dictionary has roughly <strong>900 approved words</strong> and about 1,200 words that are not approved, each with suggested alternatives. You do not need to memorize all of this to understand how STE thinks. Most rules fall into four groups.</p>
+<h3>1. Use one word for one meaning</h3>
+<p>STE picks one word for each meaning and drops its synonyms. For example, STE uses <em>start</em>, not <em>begin</em>, <em>commence</em>, or <em>initiate</em>. It prefers <em>do</em> over <em>achieve</em>, <em>carry out</em>, or <em>accomplish</em>.</p>
+<p>Each approved word also has a fixed meaning. In STE, <em>fall</em> means "to move down by the force of gravity", not "to decrease". Some words are approved only as one part of speech. <em>Check</em> is approved as a noun ("do a check"), but not as a verb.</p>
+<p>Writers can still use the nouns and verbs of their own product or field, such as feature names, UI labels, and part names. STE calls these technical nouns and technical verbs and gives rules for using them.</p>
+<h3>2. Keep sentences short and complete</h3>
+<ul><li>Write no more than <strong>20 words</strong> in a procedural sentence and no more than <strong>25 words</strong> in a descriptive sentence.</li><li>Do not drop articles, verbs, or subjects to make text shorter. "Close cover" becomes "Close the cover."</li><li>Do not stack more than <strong>three words</strong> in a noun cluster.</li></ul>
+<h3>3. Write procedures as direct commands</h3>
+<ul><li>Use the imperative: "Install the component." Do not write "The component must be installed."</li><li>Write one instruction per sentence.</li><li>Put a condition before the action. The reader must know the condition before they act.</li><li>Avoid the passive voice. In descriptive text, STE allows the passive only when you do not know who or what did the action.</li><li>Avoid most <em>-ing</em> forms. They can act as nouns, verbs, or adjectives, and that causes ambiguity.</li></ul>
+<h3>4. Structure descriptions tightly</h3>
+<ul><li>Write one topic per paragraph.</li><li>Write no more than six sentences in a paragraph.</li></ul>
+<h2>Simplified Technical English examples: before and after</h2>
+<p>The examples below show how the rules change typical help-center and manual text. They show the <em>rules</em> in action. They are not checked word by word against the full STE dictionary, so a formal STE project would still review each word.</p>
+<div class="table-wrap"><table><thead><tr><th>Before</th><th>After (STE-style)</th><th>Rule applied</th></tr></thead><tbody><tr><td>The settings must be saved before the window is closed.</td><td>Save the settings. Then close the window.</td><td>Imperative, no passive, one instruction per sentence</td></tr><tr><td>Restart the service if the dashboard shows an error.</td><td>If the dashboard shows an error, restart the service.</td><td>Condition before action</td></tr><tr><td>Initiate the export. Once it has commenced, you can begin editing again.</td><td>Start the export. When the export starts, you can edit again.</td><td>One word per meaning</td></tr><tr><td>Using the menu, select Export after selecting the file.</td><td>Select the file. In the menu, select Export.</td><td>No <em>-ing</em> forms, one instruction per sentence</td></tr><tr><td>Update the user account password reset email template.</td><td>Update the email template for password resets.</td><td>Noun clusters of three words or fewer</td></tr><tr><td>Usage may fall during holidays.</td><td>Usage can decrease during holidays.</td><td>One meaning per word (<em>fall</em> means to move down by gravity)</td></tr></tbody></table></div>
+<p>Notice that the "after" versions are not childish. They are precise. That matches the maintainers' own position: STE is not "baby English". It is a way to describe complex systems and tasks in a clear form.</p>
+<figure><img src="images/01-simplified-technical-english-inline-1.png" alt="Two colleagues compare a dense instruction sheet with a short checklist-style version while a third teammate works on a laptop"></figure>
+<h2>Is STE only for aerospace?</h2>
+<p>No. STE began in aerospace and defense, but it is now also used in the railway, medical device, automotive, and renewable energy industries. The maintainers state that its principles can improve technical documentation in any industry.</p>
+<p>There is one honest limit to know. The standard says STE is meant for procedural and descriptive technical text, not for general-purpose writing such as correspondence. Its principles still carry over, though. Short sentences, one topic per sentence, and the active voice work in almost any user manual or help article.</p>
+<p>This is also where STE differs from <a href="https://sonat.com/@sonat/sonat-articles/01-plain-language-technical-writing?lang=en">plain language</a>. Plain language is a set of principles you interpret. STE is a controlled language with a fixed rule set and a dictionary. A practical split is to use plain language for general help content, and STE rules for procedures where a misunderstanding has a real cost.</p>
+<h2>STE, translation, and AI-drafted docs</h2>
+<h3>Writing for translation</h3>
+<p>One main objective of STE is to make translation easier. When the words, their meanings, and the sentence patterns are controlled, source texts vary less. The STE maintainers say this helps human translators, neural machine translation, and large language models alike. If your readers have basic English, STE can sometimes remove the need to translate. If they do not, it makes every translation cleaner.</p>
+<p>For teams that publish docs in many languages, this is the practical payoff. Every ambiguous sentence in the source can turn into several wrong sentences in the target languages.</p>
+<h3>Using STE with AI writing tools</h3>
+<p>AI drafting has given STE new attention. One simple approach is to ask an AI tool to follow STE rules, so its output stays short and literal. The STE Maintenance Group has published a white paper on STE and artificial intelligence. Its position is clear: <em>"AI will not replace human authors, but it is reshaping technical writing."</em> The paper notes that AI can help with drafting, terminology consistency, and compliance checks. It also warns about factual accuracy, terminology control, and source traceability.</p>
+<p>The maintainers also say that no tool is required to write STE, and that no tool can replace the standard itself. Use AI and checkers as aids. Keep a human writer, who knows the product, responsible for the final text.</p>
+<h2>How to apply STE principles to your documentation</h2>
+<p>You do not need a full certification program to get value from STE. Start small and focus on the content where clarity matters most.</p>
+<ol><li><strong>Get the standard.</strong> Request the free Issue 9 PDF and read the writing rules section first.</li><li><strong>Pick high-risk content.</strong> Start with procedures: setup guides, safety steps, troubleshooting, and anything your support team answers repeatedly.</li><li><strong>Build a term list.</strong> List your product's technical nouns and verbs, such as feature names and UI labels. Choose one approved term for each concept and record it in your <a href="https://sonat.com/@sonat/sonat-articles/01-documentation-style-guide?lang=en">documentation style guide</a>.</li><li><strong>Rewrite a pilot set.</strong> Apply the four rule groups above to 10–20 topics. Compare support questions and reader feedback before and after.</li><li><strong>Add STE checks to review.</strong> Make sentence length, imperative steps, and approved terms part of your review checklist, so every update follows the same rules.</li><li><strong>Measure readability.</strong> Use a <a href="https://sonat.com/@sonat/sonat-articles/01-readability-score?lang=en">readability score</a> as a quick signal. Use reader feedback as the real test.</li><li><strong>Train the writers, not the readers.</strong> Readers do not need STE training to benefit. Writers do. The standard recommends strong English skills (C1 level) because writing STE well is a skilled task.</li></ol>
+<p>Sonat supports this workflow without extra tooling. Writers can draft in Google Docs, and the built-in readability guide flags hard-to-read text. Approval workflows let a reviewer check STE rules before a topic goes live. Version history shows what changed. When the source text is clear, machine translation into other languages starts from a much better place.</p>
+<h2>Conclusion</h2>
+<p>Simplified Technical English is not a style trend. It is a free, maintained international standard that grew out of a real safety problem. You do not need to adopt all 53 rules to benefit from it. Start with one meaning per word, short sentences, direct commands, and conditions first. These four habits make your docs easier to read, easier to translate, and easier for AI tools to use correctly.</p>
+<p>Want to put these habits into practice? <a href="https://sonat.com/pricing">Create your documentation with Sonat for free</a> and publish clear, consistent manuals your readers can follow the first time.</p>
+</article>
+</main>
+</body>
+</html>
