@@ -3,72 +3,199 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Product Documentation Template: A Simple Structure to Copy</title>
-<meta name="description" content="Copy this product documentation template: eight sections, a page template for every topic, and plain-language rules your whole team can follow.">
+<title>Product Documentation Template + Best Practices | Sonat</title>
+<meta name="description" content="A reusable product documentation template, plus the best practices behind it — organize by user goal, write for scanners, and hit the quality bar before you publish.">
 <style>
-  :root { --ink:#1f2933; --muted:#52606d; --accent:#2b6cb0; --line:#e4e7eb; --soft:#f5f7fa; }
-  * { box-sizing:border-box; }
-  body { margin:0; background:#ffffff; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; font-size:18px; line-height:1.7; }
-  main { max-width:740px; margin:0 auto; padding:48px 20px 80px; }
-  h1 { font-size:2.2rem; line-height:1.2; margin:0 0 28px; letter-spacing:-0.01em; }
-  h2 { font-size:1.5rem; line-height:1.3; margin:48px 0 14px; padding-top:8px; border-top:1px solid var(--line); }
-  h3 { font-size:1.2rem; margin:32px 0 10px; }
-  p { margin:0 0 18px; }
-  ul, ol { margin:0 0 20px; padding-left:24px; }
-  li { margin-bottom:8px; }
-  a { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
-  figure { margin:28px 0; }
-  img { display:block; width:100%; height:auto; border-radius:12px; }
-  blockquote.example { margin:24px 0; padding:20px 24px; background:var(--soft); border-left:4px solid var(--accent); border-radius:8px; font-size:1rem; }
-  blockquote.example p { margin:0 0 8px; }
-  blockquote.example ol { margin:4px 0 10px; }
-  @media (max-width:600px) { body { font-size:17px; } main { padding:28px 16px 56px; } h1 { font-size:1.75rem; } h2 { font-size:1.3rem; } }
+  :root {
+    --ink: #1a2233;
+    --muted: #55617a;
+    --accent: #1668e3;
+    --line: #e6e9f0;
+    --bg: #ffffff;
+    --soft: #f6f8fc;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    font-size: 18px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 22px 80px; }
+  h1 {
+    font-size: 2.15rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin: 0 0 1.1rem;
+  }
+  h2 {
+    font-size: 1.4rem;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin: 2.6rem 0 0.8rem;
+    padding-top: 0.4rem;
+  }
+  p { margin: 0 0 1.1rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul { margin: 0 0 1.2rem; padding-left: 1.25rem; }
+  li { margin: 0 0 0.55rem; }
+  strong { color: var(--ink); }
+  .lead { font-size: 1.16rem; color: var(--muted); }
+  .callout {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin: 1.4rem 0 1.6rem;
+  }
+  .callout p:last-child { margin-bottom: 0; }
+  .steps { padding-left: 0; list-style: none; }
+  .steps > li {
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-bottom: 12px;
+    background: #fff;
+  }
+  .steps > li > .k { display: block; font-weight: 700; margin-bottom: 6px; }
+  .steps ul { margin: 0.4rem 0 0; }
+  .cta {
+    margin-top: 2.8rem;
+    padding: 26px 24px;
+    border-radius: 14px;
+    background: var(--soft);
+    border: 1px solid var(--line);
+  }
+  .cta p:last-child { margin-bottom: 0; }
+  @media (max-width: 600px) {
+    body { font-size: 17px; }
+    .wrap { padding: 36px 18px 60px; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.25rem; }
+  }
 </style>
 </head>
 <body>
-<main>
-<article>
-<h1>Product Documentation Template: A Simple Structure Your Whole Team Can Use</h1>
-<figure><img src="images/01-product-documentation-template-hero.png" alt="Two colleagues arranging labeled binders on a shelf while a third reviews a printed product manual at a desk" loading="lazy"></figure>
-<p>Most product documentation doesn't fail because people write badly. It fails because every writer starts from a blank page. One person writes long explanations, another writes terse steps, and a third forgets troubleshooting entirely. Customers feel the difference on every page.</p>
-<p>A product documentation template fixes that before the first word is written. Below you'll find a structure you can copy today: the eight sections every product manual needs, a page template for individual topics, and the writing rules that make the whole thing usable.</p>
-<h2>What is a product documentation template?</h2>
-<p>A product documentation template is a reusable outline that defines which sections your product docs contain, what goes in each one, and how every individual page is laid out. It gives writers a starting point and gives readers a consistent experience from page to page.</p>
-<p>Think of it as two layers:</p>
-<ul><li><strong>The site structure</strong> — the sections a reader sees in your menu.</li><li><strong>The page structure</strong> — the headings and order inside each topic.</li></ul>
-<p>You need both. A great menu with inconsistent pages still feels messy, and well-written pages in a confusing menu are hard to find.</p>
-<h2>Why a template beats a blank page</h2>
-<p>Usability researchers at Nielsen Norman Group put it simply in their heuristic on help and documentation: help content should be easy to search, focused on the user's task, and list concrete steps to carry out. They also recommend chunking content, creating a clear visual hierarchy, using bulleted or numbered lists, and grouping help topics into relevant categories.</p>
-<p>A template bakes those habits in. When every how-to page has the same shape, writers don't have to remember the rules — the template remembers for them. That pays off in three ways:</p>
-<ul><li><strong>Faster writing.</strong> New authors, including subject-matter experts who rarely write, know exactly what to fill in.</li><li><strong>Easier reading.</strong> Customers learn where to look. After two or three pages, they know the steps are always under the same heading.</li><li><strong>Simpler maintenance.</strong> When a feature changes, you know which section and which page to update.</li></ul>
-<h2>The product documentation template: copy this structure</h2>
-<p>Here is a structure that works for most software and physical products. Rename sections to fit your product, but keep the order — it follows the path a new customer takes.</p>
-<ol><li><strong>Product overview.</strong> What the product does, who it's for, and the key terms a reader needs. Keep it to one page.</li><li><strong>Getting started.</strong> The shortest path from "I just signed up" or "I just unboxed it" to a first success. For a deeper walkthrough of this section, see our guide to writing a <a href="https://sonat.com/@sonat/sonat-articles/01-quick-start-guide?lang=en">quick start guide</a>.</li><li><strong>How-to guides.</strong> One page per task: "Invite a teammate," "Export a report," "Replace the filter." This is usually the largest section.</li><li><strong>Concepts.</strong> Short explanations of how things work and why — for example, how permissions are inherited or why a machine needs calibration.</li><li><strong>Reference.</strong> Facts readers look up rather than read: settings, specifications, limits, error codes, and a glossary.</li><li><strong>Troubleshooting.</strong> Symptoms, likely causes, and fixes, written from the customer's point of view ("The device won't turn on").</li><li><strong>FAQ.</strong> The handful of questions your support team answers every week. Link each answer to the full how-to page.</li><li><strong>What's new.</strong> A running record of changes so returning readers can catch up. Our guide to <a href="https://sonat.com/@sonat/sonat-articles/01-release-notes?lang=en">release notes</a> covers how to write this section well.</li></ol>
-<h3>Why this order works</h3>
-<p>The structure maps closely to the Diátaxis framework, a vendor-neutral model for technical documentation. Diátaxis identifies four distinct user needs and four matching forms of documentation:</p>
-<ul><li><strong>Tutorials</strong> serve <em>learning</em> — a lesson that takes the reader by the hand. (Your getting-started section.)</li><li><strong>How-to guides</strong> serve <em>doing</em> — they address a real-world goal or problem. (Your how-to section.)</li><li><strong>Reference</strong> serves <em>information</em> — the facts a user needs to do things correctly. (Your reference section.)</li><li><strong>Explanation</strong> serves <em>understanding</em> — it helps answer the question "why?" (Your concepts section.)</li></ul>
-<p>Troubleshooting, FAQ, and what's new are practical additions on top. They catch readers who arrive with a problem rather than a plan.</p>
-<p>The most common mistake is mixing these types on one page — a how-to guide that stops halfway through to explain the history of a feature. Keep each page to one job and link to the others.</p>
-<h2>A page template for every topic</h2>
-<figure><img src="images/01-product-documentation-template-inline.png" alt="A writer at a desk filling in a printed page outline with clear section boxes while a teammate points to a numbered checklist on the wall" loading="lazy"></figure>
-<p>The site structure tells readers where to go. The page template tells them what to expect once they arrive. Use this user manual template for every how-to page:</p>
-<ul><li><strong>Title as a task.</strong> Start with a verb: "Set up two-factor authentication," not "Two-factor authentication."</li><li><strong>One-line purpose.</strong> What the reader will achieve, in a single sentence.</li><li><strong>Before you start.</strong> Permissions, tools, or settings the reader needs first. Skip it if there are none.</li><li><strong>Steps.</strong> A numbered list, one action per step, each starting with a verb.</li><li><strong>Result.</strong> What the reader should see when it worked.</li><li><strong>Next steps.</strong> One or two links to related tasks.</li></ul>
-<p>Here's a short user manual example using that template:</p>
-<blockquote class="example"><p><strong>Export a monthly report</strong></p><p>Download your monthly usage data as a spreadsheet.</p><p><em>Before you start:</em> You need the Admin role.</p><ol><li>Open <strong>Reports</strong>.</li><li>Select the month you want.</li><li>Select <strong>Export</strong>, then choose <strong>CSV</strong>.</li></ol><p><em>Result:</em> The file downloads to your computer.</p><p><em>Next:</em> Schedule a recurring report.</p></blockquote>
-<p>The same template works as a user guide template, too. Teams use "user manual" and "user guide" interchangeably; what matters is that every page follows one predictable shape. For more on writing the steps themselves, read our guide on <a href="https://sonat.com/@sonat/sonat-articles/01-how-to-write-step-by-step-instructions?lang=en">how to write step-by-step instructions</a>.</p>
-<h2>How to write a user manual people actually use</h2>
-<p>A template gives you structure. The writing inside it still decides whether customers succeed. These product documentation best practices keep pages clear:</p>
-<ul><li><strong>Write for one audience.</strong> Plain-language guidance from the U.S. government's digital.gov puts it first: know who you're writing for. A page for administrators and a page for first-time users are different pages.</li><li><strong>Use active voice.</strong> Digital.gov notes that active voice makes it clear who should do what. "Select <strong>Save</strong>" beats "The <strong>Save</strong> button should be selected."</li><li><strong>Use present tense and "you."</strong> Its plain-language guidance calls present tense the simplest and strongest form of a verb. Address the reader directly: "You can change this later."</li><li><strong>Keep sections short.</strong> Digital.gov lists short sections and shorter words among the features that make content easier to understand. If a page needs a scroll bar on a laptop, consider splitting it.</li><li><strong>Don't rely on video alone.</strong> Nielsen Norman Group recommends still offering text-based help, because people aren't always able to — or don't want to — watch videos. Use video to support the steps, not to replace them.</li><li><strong>Surface what people need most.</strong> The same research suggests highlighting frequently viewed content. Your FAQ and the top five how-to pages deserve a spot on the home page.</li></ul>
-<h2>Product documentation is going digital — plan for it</h2>
-<p>For teams that make physical products, there's a timely reason to get your structure in order. The EU's Machinery Regulation (EU) 2023/1230 applies on a mandatory basis from 20 January 2027. According to the European Commission, it clarifies the conditions under which instructions for use can be provided in a digital format. The EU's occupational safety agency summarizes that instructions must be easily understood by users and may be provided digitally.</p>
-<p>If your manuals still live in print-ready PDFs, this is a good moment to move to an online structure. Confirm the exact requirements for your products with your compliance team — the regulation sets specific conditions — but a well-organized, searchable online manual is a strong foundation for whatever format you need to deliver.</p>
-<h2>Putting the template to work in Sonat</h2>
-<p>You can apply this product documentation template in any tool. <a href="https://sonat.com/">Sonat</a> is built to make it easy for non-technical teams:</p>
-<ul><li><strong>Write where you already write.</strong> Draft in Google Docs and sync to Sonat with your formatting intact, or use the built-in editor.</li><li><strong>Start from templates.</strong> Templates with example content mean no one starts from a blank page.</li><li><strong>Mirror the structure in your menu.</strong> The menu builder lets you set up the eight sections once, so every new page lands in the right place.</li><li><strong>Keep versions straight.</strong> Variants let you maintain parallel manuals for different product editions or releases.</li><li><strong>Publish and improve.</strong> Publish to your own domain in one click, then use reader feedback on each topic and the readability guide to improve weak pages.</li><li><strong>Reach more customers.</strong> Machine translation helps you publish the same structure in multiple languages.</li></ul>
-<h2>Start with structure, then write</h2>
-<p>A product documentation template isn't paperwork. It's the decision you make once so that every writer, on every page, makes fewer decisions later. Start with the eight sections, apply the page template to your five most-visited tasks, and expand from there.</p>
-<p>Want to see how it looks published? Build your first manual on <a href="https://sonat.com/">Sonat</a> — the Free plan is free forever, with no credit card required.</p>
-</article>
+<main class="wrap">
+  <article>
+    <h1>How to Write Product Documentation: A Practical Template</h1>
+
+    <p class="lead">You already know your product inside out. The hard part is handing that knowledge to someone who doesn't — clearly enough that they can act on it without emailing support. Most product documentation fails here not because the writing is bad, but because there's no structure underneath it: features get explained in the order they were built, not the order a reader needs them.</p>
+
+    <p>This guide fixes that. You'll get a reusable product documentation template you can copy today, plus the small set of best practices that make the template work — how to organize by what the reader is trying to do, how to write for the way people actually read, and the quality bar your docs should clear before you publish.</p>
+
+    <h2>What is product documentation?</h2>
+    <p>Product documentation is the set of written and visual materials that help people install, use, and get value from your product — user manuals, how-to guides, reference material, and troubleshooting help. Good documentation reduces support tickets, speeds up onboarding, and quietly shapes whether a new user sticks around.</p>
+
+    <h2>Start with the job, not the feature</h2>
+    <p>Before you open a template, decide what each page is <em>for</em>. A widely used documentation model sorts every page into one of four types, each answering a different reader question:</p>
+    <ul>
+      <li><strong>Tutorial</strong> — "Get me started." A guided, first-run lesson where the reader learns by doing. Success is a completed task, not a list of options.</li>
+      <li><strong>How-to guide</strong> — "Help me do this specific thing." The reader already knows the basics and wants steps to finish a real task.</li>
+      <li><strong>Reference</strong> — "Tell me the exact detail." Settings, limits, fields, and specifications, structured so a reader can look up one fact fast.</li>
+      <li><strong>Explanation</strong> — "Help me understand why." Background and concepts that give the rest of the docs meaning.</li>
+    </ul>
+    <p>The mistake almost everyone makes is blending these on one page — a tutorial that keeps stopping to explain internals, or a reference table wrapped in narrative. Keep them separate. When a page has one job, it's easier to write, easier to scan, and easier to keep up to date.</p>
+
+    <h2>A reusable product documentation template</h2>
+    <p>Here's a section-by-section template that works for most software products, hardware, or internal tools. Treat it as a starting outline — delete what you don't need, and repeat the "Tasks" block once per major workflow.</p>
+    <ul class="steps">
+      <li><span class="k">1. Overview (Explanation)</span>
+        <ul>
+          <li>What the product does, in two or three sentences.</li>
+          <li>Who it's for and the main problems it solves.</li>
+          <li>A labeled screenshot or diagram of the interface, so readers can orient themselves before any steps begin.</li>
+        </ul>
+      </li>
+      <li><span class="k">2. Before you start (Reference)</span>
+        <ul>
+          <li>Prerequisites: accounts, permissions, hardware, or setup required.</li>
+          <li>System requirements and known limits.</li>
+        </ul>
+      </li>
+      <li><span class="k">3. Getting started (Tutorial)</span>
+        <ul>
+          <li>One guided path from zero to a first meaningful result.</li>
+          <li>Numbered steps, one action per step, with a screenshot at each decision point.</li>
+          <li>A clear "you're done when…" checkpoint at the end.</li>
+        </ul>
+      </li>
+      <li><span class="k">4. Tasks (How-to guides) — repeat per workflow</span>
+        <ul>
+          <li>A goal-shaped heading: "How to invite a teammate," not "User management."</li>
+          <li>Prerequisites for this task, then numbered steps.</li>
+          <li>The expected result, and what to do if it doesn't happen.</li>
+        </ul>
+      </li>
+      <li><span class="k">5. Reference</span>
+        <ul>
+          <li>Settings, fields, and options in tables.</li>
+          <li>Plans, limits, and permissions.</li>
+          <li>Keyboard shortcuts or API details, if relevant.</li>
+        </ul>
+      </li>
+      <li><span class="k">6. Troubleshooting &amp; FAQ (How-to + Reference)</span>
+        <ul>
+          <li>The five to ten problems support actually sees, each with a symptom and a fix.</li>
+          <li>Short answers to the questions readers ask before they commit.</li>
+        </ul>
+      </li>
+      <li><span class="k">7. What's new (Reference)</span>
+        <ul>
+          <li>Dated release notes so returning users can see what changed.</li>
+        </ul>
+      </li>
+    </ul>
+    <p>Give every page a consistent shape: a descriptive heading, a one-line summary of what the reader will accomplish, then the content. Consistent structure is a documented quality principle for instructions — readers learn your pattern once and reuse it everywhere.</p>
+
+    <h2>Adapt the template to your product</h2>
+    <p>The seven sections stay the same; what fills them shifts with what you're documenting. A few common cases:</p>
+    <ul>
+      <li><strong>SaaS or web app</strong> — Getting started is an in-product tour to the first "aha" moment. Tasks map to features (invite a teammate, connect an integration, export data). Reference covers plans, limits, and permissions, and What's new carries your release notes.</li>
+      <li><strong>Physical product or hardware</strong> — Before you start becomes safety notices, box contents, and tools required. Getting started is assembly or first-time setup with a photo at every step. Reference holds specifications and part numbers.</li>
+      <li><strong>Internal tool or process</strong> — Overview names the team and the process it supports. Tasks are the standard operating procedures people run, and Troubleshooting captures the tribal knowledge that usually lives in someone's head.</li>
+    </ul>
+    <p>Whatever the product, resist the urge to invent a brand-new structure per page. One predictable shape, applied everywhere, is what lets a reader move through your docs on autopilot.</p>
+
+    <h2>Write for how people actually read</h2>
+    <p>Nobody reads documentation front to back. Usability research is blunt about this: online, people scan for the few words that match their goal and bail the moment a page feels dense. In controlled testing, rewriting the same content to be concise, scannable, and objective more than doubled its measured usability — the single biggest gains came from cutting length and making the page easy to skim.</p>
+    <p>Translate that into a few habits:</p>
+    <ul>
+      <li><strong>Front-load the point.</strong> Put the outcome in the heading and the first sentence, not three paragraphs down.</li>
+      <li><strong>One idea per paragraph.</strong> Keep paragraphs to a few lines so a scanner can graze the opening sentences and still follow along.</li>
+      <li><strong>Use real bulleted and numbered lists</strong> for steps and parallel items, so the eye can lock onto the next action.</li>
+      <li><strong>Bold the words that matter</strong> — a setting name, a button label — but don't bold half the sentence, or nothing stands out.</li>
+      <li><strong>Write plainly.</strong> Know your audience, prefer simple words, use active voice, and keep sentences short. If a reader has to reread a step, that step is too long.</li>
+    </ul>
+    <p>Screenshots and short diagrams help here too. A labeled image every few hundred words breaks up the wall of text and lets visual scanners find their place.</p>
+
+    <h2>The quality bar before you publish</h2>
+    <p>The international standard for instructions for use of products spells out what "good" looks like, and it's a useful pre-publish checklist. Before a page goes live, check it against these principles:</p>
+    <ul>
+      <li><strong>Complete</strong> — nothing a reader needs to finish the task is missing.</li>
+      <li><strong>Correct</strong> — every step, value, and screenshot matches the current product.</li>
+      <li><strong>Concise</strong> — only what's needed; no padding, no restating the heading.</li>
+      <li><strong>Consistent</strong> — the same terms and structure across every page.</li>
+      <li><strong>Comprehensible</strong> — plain wording, clear illustrations, obvious warnings.</li>
+      <li><strong>Accessible</strong> — easy to search, navigate, and read on any device.</li>
+    </ul>
+    <p>The theme running through all of these is <em>audience orientation</em>: the docs match the skills, language, and situation of the people actually using them, not the internal vocabulary of the team that built the product.</p>
+
+    <h2>Keep it a living resource</h2>
+    <p>The biggest documentation problem isn't writing the first version — it's the version that quietly goes stale after the next release. Docs that don't match the product erode trust faster than no docs at all.</p>
+    <p>Two things keep documentation honest. First, a <strong>single source of truth</strong>: one home for every topic, with a version history so you can see what changed and roll back a bad edit. Second, a <strong>feedback loop</strong>: let readers flag a page that didn't help, and route that signal back to whoever owns the doc. When updating is a small, routine edit rather than a project, docs stay current.</p>
+
+    <h2>Put the template to work</h2>
+    <p>Structure is what separates documentation people rely on from documentation people route around. Decide what each page is for, drop it into the template, write it to be scanned, and check it against the quality bar before you publish. Do that consistently and your docs start doing real work — deflecting tickets and getting new users to value faster.</p>
+    <div class="cta">
+      <p>That's exactly the workflow <a href="https://sonat.com">Sonat</a> is built for. You draft in a familiar editor (or straight from Google Docs), reuse templates so every page keeps the same shape, publish to a fast, searchable, mobile-friendly site on your own domain, and keep everything version-controlled as a single source of truth — with machine translation when your audience spans languages.</p>
+      <p>It's a free, no-technical-setup way to turn this template into a manual your users actually read.</p>
+    </div>
+  </article>
 </main>
 </body>
 </html>
