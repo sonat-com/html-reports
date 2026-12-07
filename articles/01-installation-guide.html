@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Write an Installation Guide (With a Free Template)</title>
+<meta name="description" content="Learn how to write an installation guide customers can follow, from prerequisites to verification, plus a free installation guide template you can copy.">
+<style>
+  :root { --ink:#1f2933; --muted:#52606d; --accent:#2b6cb0; --line:#e4e7eb; --soft:#f5f7fa; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#ffffff; color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; font-size:18px; line-height:1.7; }
+  main { max-width:740px; margin:0 auto; padding:48px 20px 80px; }
+  h1 { font-size:2.2rem; line-height:1.2; margin:0 0 28px; letter-spacing:-0.01em; }
+  h2 { font-size:1.5rem; line-height:1.3; margin:48px 0 14px; padding-top:8px; border-top:1px solid var(--line); }
+  h3 { font-size:1.2rem; margin:32px 0 10px; }
+  p { margin:0 0 18px; }
+  ul, ol { margin:0 0 20px; padding-left:24px; }
+  li { margin-bottom:8px; }
+  a { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+  figure { margin:28px 0; }
+  img { display:block; width:100%; height:auto; border-radius:12px; }
+  blockquote.example { margin:24px 0; padding:20px 24px; background:var(--soft); border-left:4px solid var(--accent); border-radius:8px; font-size:1rem; }
+  blockquote.example p { margin:0 0 8px; }
+  blockquote.example ol { margin:4px 0 10px; }
+  @media (max-width:600px) { body { font-size:17px; } main { padding:28px 16px 56px; } h1 { font-size:1.75rem; } h2 { font-size:1.3rem; } }
+</style>
+</head>
+<body>
+<main>
+<article>
+<h1>How to Write an Installation Guide Customers Can Follow</h1>
+<figure><img src="images/01-installation-guide-hero.png" alt="A person kneeling beside a wall-mounted device with a toolbox open on the floor while a colleague holds a tablet showing setup instructions" loading="lazy"></figure>
+<p>The installation is the first real moment a customer spends with your product. If it goes well, they move on to using it. If it stalls on step four, they open a support ticket — or a return request.</p>
+<p>A good installation guide prevents that. This article walks through what to include, how to write each part, and how to keep the guide accurate as your product changes. At the end, you'll find an installation guide template you can copy for software or hardware.</p>
+<h2>What is an installation guide?</h2>
+<p>An installation guide is a document that takes a reader from an uninstalled product to a working one. It lists what they need before they start, gives the setup steps in order, shows how to confirm success, and explains what to do when something goes wrong.</p>
+<p>It's narrower than a full user manual. The manual covers everything a product does; the installation guide covers one job and stops when the product is ready to use. It's also different from a <a href="https://sonat.com/@sonat/sonat-articles/01-quick-start-guide?lang=en">quick start guide</a>, which assumes setup is already done and gets the reader to a first success.</p>
+<h2>What to include in an installation guide</h2>
+<p>Most installation documentation follows the same core shape, whether you're shipping a desktop app or a wall-mounted sensor:</p>
+<ul><li><strong>Overview.</strong> What will be installed and roughly how long it takes.</li><li><strong>Requirements.</strong> Supported systems, hardware, space, power, network, or accounts.</li><li><strong>Before you begin.</strong> Tools, permissions, downloads, and preparation steps.</li><li><strong>Installation steps.</strong> Numbered, in the exact order the reader performs them.</li><li><strong>Verify the installation.</strong> How the reader knows it worked.</li><li><strong>Troubleshooting.</strong> Common problems with clear fixes.</li><li><strong>Next steps.</strong> Where to go once the product is running.</li></ul>
+<p>Physical products usually add safety information, a parts list, and site preparation. Software guides usually add upgrade and uninstall instructions.</p>
+<h2>How to write an installation guide, step by step</h2>
+<h3>1. Know who is installing — and where</h3>
+<p>Start by naming the reader. An IT administrator installing software on a hundred machines needs different detail than a homeowner mounting a single device. Plain-language guidance from digital.gov puts it simply: write for your specific audience.</p>
+<p>Then pin down the environment. Which operating systems, versions, or site conditions do you support? An installation guide that quietly assumes one setup will fail for everyone else.</p>
+<h3>2. Put requirements and prerequisites first</h3>
+<p>Few things stall an installation faster than a missing tool discovered halfway through. Google's developer documentation style guide advises making sure the reader has the information they need to prepare for the task ahead of time.</p>
+<p>List everything up front:</p>
+<ul><li>System or site requirements, written as checks the reader can confirm.</li><li>Accounts, licenses, or credentials they need.</li><li>Tools and parts, ideally with a photo or illustration.</li><li>Anything they must download, back up, or switch off first.</li></ul>
+<h3>3. Write one action per step</h3>
+<p>Each numbered step should do one thing. Google's style guide recommends one step for each action, focusing on one reader decision at a time. It also suggests stating the location of an action before the action itself, then the result:</p>
+<ul><li>Weak: "Click Next after choosing your folder in the installer and accepting the license."</li><li>Better: "In the installer, select <strong>Browse</strong> and choose a folder. The folder path appears in the field."</li></ul>
+<p>Start steps with a verb, use present tense, and address the reader as "you." Digital.gov notes that active voice makes it clear who should do what — which matters a lot when "who" is the person holding the drill. For more on phrasing, see our guide on <a href="https://sonat.com/@sonat/sonat-articles/01-how-to-write-step-by-step-instructions?lang=en">how to write step-by-step instructions</a>.</p>
+<h3>4. Add checkpoints so readers know it worked</h3>
+<p>Long installations need reassurance along the way. After any step with a visible outcome, tell the reader what they should see: a status light, a confirmation message, a new icon. If the result doesn't match, they can stop right there instead of five steps later.</p>
+<p>End the main procedure with a dedicated "Verify the installation" section. Give the reader one simple test — open the app and sign in, run a status command, press the test button — and describe the expected result.</p>
+<h3>5. Plan for the unexpected</h3>
+<p>Real installations branch. The reader might be upgrading rather than installing fresh, or might hit a firewall. The Diátaxis documentation framework acknowledges that a how-to guide can't address every possible case, and recommends conditional imperatives to stay open to the range of possibilities: "If you see an error about permissions, run the installer as an administrator."</p>
+<p>Keep branches short. If a path grows beyond two or three steps, give it its own section and link to it. Mark optional steps clearly; Google's style guide suggests starting them with <em>Optional:</em>.</p>
+<h3>6. Put warnings before the step, not after</h3>
+<p>A warning that appears after the risky action is a note in a post-mortem. Place every caution directly before the step it applies to, and say what could happen and how to avoid it. For products with real safety risks, follow the safety-message standard that applies in your market, and have your compliance team review the wording.</p>
+<figure><img src="images/01-installation-guide-inline.png" alt="A tester at a clean workbench following a printed checklist step by step while a writer beside them takes notes on a clipboard" loading="lazy"></figure>
+<h3>7. Test it on a clean setup</h3>
+<p>Writers know the product too well to spot their own gaps. Before publishing, have someone unfamiliar with the product follow the guide exactly on a fresh machine or a new unit — no shortcuts, no hints. Every place they hesitate is a step that needs work.</p>
+<h2>Installation guide template</h2>
+<p>Copy this installation guide template and fill in each section. It works as an installation manual template for hardware and as a software installation guide template.</p>
+<ol><li><strong>Title.</strong> "Install [product name] on [platform or location]."</li><li><strong>Overview.</strong> One or two sentences on what the reader will install and how long it takes.</li><li><strong>Requirements.</strong> A checklist of supported systems, hardware, space, power, network, and accounts.</li><li><strong>Before you begin.</strong> Tools and parts, downloads, backups, permissions, and safety preparation.</li><li><strong>Install [product].</strong> Numbered steps, one action each, with the expected result after key steps.</li><li><strong>Verify the installation.</strong> One test and the result the reader should see.</li><li><strong>Troubleshooting.</strong> A short list of symptoms with causes and fixes. Our <a href="https://sonat.com/@sonat/sonat-articles/01-troubleshooting-guide-template?lang=en">troubleshooting guide template</a> shows how to structure this part.</li><li><strong>Next steps.</strong> Links to configuration, the quick start guide, and the full user manual.</li><li><strong>Upgrade and uninstall</strong> (software) or <strong>Maintenance</strong> (hardware). Optional, but readers will look for it.</li></ol>
+<p>Here's a short installation guide example for step 5:</p>
+<blockquote class="example"><p><strong>Install the desktop app on Windows</strong></p><ol><li>Open the file you downloaded, <strong>Setup.exe</strong>.</li><li>In the installer, select <strong>Install</strong>. A progress bar appears.</li><li>When the installation finishes, select <strong>Launch</strong>. The sign-in screen opens.</li></ol><p><em>If Windows asks for permission to make changes, select Yes.</em></p></blockquote>
+<h2>Software vs. hardware installation guides</h2>
+<p>The structure is the same, but the emphasis shifts.</p>
+<p><strong>Software installation guides</strong> focus on:</p>
+<ul><li>Exact version and system requirements.</li><li>Clear choices during setup (install location, components, settings).</li><li>Upgrade paths from older versions and how to uninstall cleanly.</li></ul>
+<p><strong>Hardware installation guides</strong> focus on:</p>
+<ul><li>Safety information and warnings before each risky step.</li><li>Parts lists, tools, and site preparation.</li><li>Illustrations that show orientation and placement — readers' hands are busy, so pictures do a lot of the work.</li></ul>
+<p>For physical products, international guidance exists too. IEC/IEEE 82079-1, published jointly by IEC, IEEE, and ISO, sets general principles and detailed requirements for instructions for use for products ranging from a tin of paint to large or highly complex products. If you sell machinery in the EU, note that the Machinery Regulation (EU) 2023/1230 applies from 20 January 2027 and sets the conditions under which instructions for use can be provided digitally. Check the specific requirements with your compliance team.</p>
+<h2>Keep installation documentation current</h2>
+<p>Installation steps break quietly. A new installer screen, a renamed menu, or a changed bracket can make a perfect guide wrong overnight. A few habits keep it accurate:</p>
+<ul><li><strong>Review the guide with every release.</strong> Add it to your release checklist, alongside your <a href="https://sonat.com/@sonat/sonat-articles/01-release-notes?lang=en">release notes</a>.</li><li><strong>Keep versions separate.</strong> Customers on older versions still need their own instructions.</li><li><strong>Make it searchable.</strong> Nielsen Norman Group recommends help that's easy to search and focused on the user's task, with concrete steps. Include the exact wording of common error messages, so a reader who searches for one lands on the fix.</li><li><strong>Offer text, not just video.</strong> The same research recommends text-based help, because people aren't always able to watch videos — especially mid-installation.</li></ul>
+<h2>Publish installation guides with Sonat</h2>
+<p><a href="https://sonat.com/">Sonat</a> helps non-technical teams write and publish installation guides without wrestling with tools:</p>
+<ul><li><strong>Draft in Google Docs</strong> and sync to Sonat with formatting intact, or use the built-in editor.</li><li><strong>Use variants</strong> to keep separate installation guides for different product versions or editions.</li><li><strong>Publish online in one click</strong> on your own domain, so you can link to the guide from the box, the app, or your support emails.</li><li><strong>Learn from readers.</strong> Feedback on each topic shows where people get stuck, so you know which step to fix first.</li><li><strong>Translate</strong> your installation guide into other languages with machine translation.</li></ul>
+<h2>Make the first five minutes count</h2>
+<p>An installation guide is the first piece of documentation most customers read — and sometimes the only one. Write for one reader, put requirements first, keep each step to one action, and confirm success before you say goodbye. Start with the template above, test it on a clean setup, and your next installation will feel like the product was built for them.</p>
+<p>Ready to publish yours? Create your first guide on <a href="https://sonat.com/">Sonat</a> — the Free plan is free forever, no credit card required.</p>
+</article>
+</main>
+</body>
+</html>
